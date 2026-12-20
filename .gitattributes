@@ -1,0 +1,7 @@
+# Preserve evidence-manifest byte hashes across Windows and Linux checkouts.
+* -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary

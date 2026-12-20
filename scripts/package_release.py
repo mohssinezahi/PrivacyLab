@@ -16,7 +16,7 @@ def release_files():
         for p in (ROOT/name).rglob('*'):
             if p.is_file() and not (set(p.parts)&SKIP) and p.suffix not in ('.pyc','.tsbuildinfo','.log'):
                 selected.add(p)
-    for pattern in ('requirements*.txt','*.py','README.md','.env.example','.gitignore','pytest.ini'):
+    for pattern in ('requirements*.txt','*.py','README.md','.env.example','.gitignore','.gitattributes','pytest.ini'):
         selected.update(ROOT.glob(pattern))
     selected.update((ROOT/'data').glob('*.json'))
     selected.update(p for p in (ROOT/'data/generated').rglob('*') if p.is_file())

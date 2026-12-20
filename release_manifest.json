@@ -164,7 +164,7 @@
   "scripts/browser_audit.py": "1de47aebf2d3bce109f8402a0fc0dfdc711be29aa7aa9f5e649d5bc6632013f8",
   "scripts/build_research_report.py": "d257b1be41f599c208345171e181ea7fe35ddc2793a06fe6dfae9a3db59ab898",
   "scripts/check_llm.py": "70b4c2f9b1b5dd41c9c49630f793cc7ad35345224d09e74e1951c3e08c27f128",
-  "scripts/package_release.py": "f32f3af75f2c47dacd1adbb3948e285f4217d94aa675de5a0c1b07335e4f51a5",
+  "scripts/package_release.py": "f95a0e686e8a9217411df2ac26808301060b9c05cd97679edb04696cb63eb69e",
   "scripts/run_epsilon_study.py": "f36dea73a2f1c12a0e7116990cfa142ac69770e059f839818eba6847ecb495d7",
   "scripts/run_web_checks.py": "fa24c36280aa3cb7bd1f00f061006ea75e9c51c23af3d685d8093438f6432058",
   "scripts/web_e2e.py": "bf340e44e84831e217b265c6982616fb491ac0b216664ff61bce7c390537c02a",
@@ -177,5 +177,6 @@
   "ui/components.py": "4360fb19146dbb403d6dd79c4902bdaebba6b526a47da6d1390e4d55eb065b00",
   "ui/pages.py": "6ea2db66bbfc258bb5d2a70c3fd8fbe045ce2a3fac8be558682bba731f5fd69f",
   "validate.py": "9aec7a9b1d18d7c80ad0069877362f8efc99ce070609bf436a4a9f8ee2545ab0",
-  "reports/results/portable-tests.xml": "0a985ede6ac2f5183f17737fd3f574d2657c077ab183ef6b9d71c16a6c8da4dc"
+  "reports/results/portable-tests.xml": "0a985ede6ac2f5183f17737fd3f574d2657c077ab183ef6b9d71c16a6c8da4dc",
+  ".gitattributes": "3c926ed26f57ff9797b1b5394e59c033660c67907af313f122a866a4fed651f8"
 }
