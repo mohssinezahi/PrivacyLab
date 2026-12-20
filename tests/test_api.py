@@ -16,6 +16,8 @@ def client(tmp_path): return TestClient(create_app(tmp_path/'test.sqlite'))
 @pytest.fixture(autouse=True)
 def isolate_llm_environment(monkeypatch):
     monkeypatch.delenv('NVIDIA_API_KEY',raising=False)
+    # Explicitly isolate mock provider tests from an operator's offline switch.
+    monkeypatch.setenv('NVIDIA_LLM_ENABLED','true')
     import rag.generation
     monkeypatch.setattr(rag.generation,'_load_dotenv',lambda: None)
 
