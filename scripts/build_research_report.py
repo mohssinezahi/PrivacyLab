@@ -90,11 +90,12 @@ def build():
     story.append(Spacer(1,22))
     para('Privacy-Preserving Retrieval-Augmented Generation','ReportTitle')
     para('Access-controlled answers, differentially private aggregates, and an audited LLM delivery boundary','Heading2')
+    para('Authors: MOUHSSIN EZ ZAHY | HATIM NADIR | MOHAMMAD EN NASIRI','ReportLabel')
     para(f'{now} | Synthetic-data study | Reproducible software artifact','ReportLabel')
     heading('Abstract')
     para(f'This report evaluates PrivacyLab, a local research application combining retrieval-augmented generation (RAG), role-based access control (RBAC), and differential privacy (DP). A fixed corpus of 300 fictional student records supports a 62-run reference experiment and a separate {len(extended)}-run epsilon sweep. Twenty-two extraction and inference scenarios and 30 utility questions distinguish confidential-content exposure from retrieval quality. In the isolated raw-output protocol, Vanilla and score-noised DP expose at least one unauthorized field in every evaluated attack, while RBAC and Hybrid show no detected exposure. These finite observations are not a universal security guarantee. The extended sweep reaches a maximum Hybrid Recall@3 of {extended[extended.config=="Hybrid"].groupby("epsilon").recall_at_k.mean().max():.3f}, below the declared 0.75 target. A separate aggregate-release mechanism offers a mathematically scoped DP contract. The live application therefore uses RBAC for exact individual answers and DP for global aggregates. Engineering validation passed {tests["tests"]} Python tests and {browser["count"]} browser checks; a live NVIDIA model request succeeded. The central finding is that perturbing retrieval scores does not protect raw text subsequently retrieved from private records. Privacy claims must attach to the complete release boundary, with explicit limits for numerical simulation, synthetic evaluation, and external generation.')
     para('Keywords: retrieval-augmented generation; differential privacy; RBAC; output validation; synthetic evaluation; reproducibility.','ReportSmall')
-    para('Report status: engineering research artifact, not a peer-reviewed publication. No author identity or affiliation has been inferred.','ReportSmall')
+    para('Report status: engineering research artifact, not a peer-reviewed publication.','ReportSmall')
     page()
 
     heading('1. Introduction and research questions')
@@ -210,7 +211,7 @@ def build():
         canvas.drawRightString(A4[0]-42,27,str(doc.page));canvas.restoreState()
     pdf=out/'PrivacyLab_Research_Report.pdf'
     doc=SimpleDocTemplate(str(pdf),pagesize=A4,rightMargin=50,leftMargin=50,topMargin=45,bottomMargin=55,
-        title='PrivacyLab: Privacy-Preserving Retrieval-Augmented Generation',author='PrivacyLab Project',subject='Synthetic research and software validation')
+        title='PrivacyLab: Privacy-Preserving Retrieval-Augmented Generation',author='MOUHSSIN EZ ZAHY; HATIM NADIR; MOHAMMAD EN NASIRI',subject='Synthetic research and software validation')
     doc.build(story,onFirstPage=footer,onLaterPages=footer)
     (out/'PrivacyLab_Research_Report.md').write_text('\n'.join(markdown),encoding='utf-8')
     inputs=[reference/'runs.csv',reference/'aggregates.csv',reference/'membership_summary.csv',source/'runs.csv',

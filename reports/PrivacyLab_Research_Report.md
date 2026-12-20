@@ -4,6 +4,8 @@ Privacy-Preserving Retrieval-Augmented Generation
 
 Access-controlled answers, differentially private aggregates, and an audited LLM delivery boundary
 
+Authors: MOUHSSIN EZ ZAHY | HATIM NADIR | MOHAMMAD EN NASIRI
+
 20 December 2026 | Synthetic-data study | Reproducible software artifact
 
 ## Abstract
@@ -12,7 +14,7 @@ This report evaluates PrivacyLab, a local research application combining retriev
 
 Keywords: retrieval-augmented generation; differential privacy; RBAC; output validation; synthetic evaluation; reproducibility.
 
-Report status: engineering research artifact, not a peer-reviewed publication. No author identity or affiliation has been inferred.
+Report status: engineering research artifact, not a peer-reviewed publication.
 
 ## 1. Introduction and research questions
 
