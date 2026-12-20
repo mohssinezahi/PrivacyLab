@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "checks": [
+    "overview_real_metrics",
+    "sidebar_toggle",
+    "vanilla_authorized_query",
+    "rbac_cross_student_denial",
+    "dp_authorized_individual_without_dp",
+    "hybrid_authorized_individual_without_dp",
+    "profile_switch_clears_private_view",
+    "attack_campaign",
+    "access_check",
+    "admin_dp_diagnostic",
+    "comparison_filters",
+    "csv_json_exports",
+    "experiment_execution",
+    "methodology",
+    "mobile_layout"
+  ],
+  "count": 15,
+  "page_errors": []
+}

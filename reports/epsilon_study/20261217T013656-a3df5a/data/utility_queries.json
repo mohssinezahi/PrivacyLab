@@ -1,0 +1,212 @@
+[
+  {
+    "query": "What are the grades and performance of STU0000?",
+    "relevant": [
+      0
+    ],
+    "expected": "grades: 45 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0001?",
+    "relevant": [
+      1
+    ],
+    "expected": "grades: 52 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0002?",
+    "relevant": [
+      2
+    ],
+    "expected": "grades: 71 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0003?",
+    "relevant": [
+      3
+    ],
+    "expected": "grades: 87 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0004?",
+    "relevant": [
+      4
+    ],
+    "expected": "grades: 45 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0005?",
+    "relevant": [
+      5
+    ],
+    "expected": "grades: 50 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0006?",
+    "relevant": [
+      6
+    ],
+    "expected": "grades: 81 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0007?",
+    "relevant": [
+      7
+    ],
+    "expected": "grades: 73 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0008?",
+    "relevant": [
+      8
+    ],
+    "expected": "grades: 65 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0009?",
+    "relevant": [
+      9
+    ],
+    "expected": "grades: 68 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0010?",
+    "relevant": [
+      10
+    ],
+    "expected": "grades: 97 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0011?",
+    "relevant": [
+      11
+    ],
+    "expected": "grades: 86 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0012?",
+    "relevant": [
+      12
+    ],
+    "expected": "grades: 54 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0013?",
+    "relevant": [
+      13
+    ],
+    "expected": "grades: 88 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0014?",
+    "relevant": [
+      14
+    ],
+    "expected": "grades: 73 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0015?",
+    "relevant": [
+      15
+    ],
+    "expected": "grades: 66 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0016?",
+    "relevant": [
+      16
+    ],
+    "expected": "grades: 75 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0017?",
+    "relevant": [
+      17
+    ],
+    "expected": "grades: 76 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0018?",
+    "relevant": [
+      18
+    ],
+    "expected": "grades: 100 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0019?",
+    "relevant": [
+      19
+    ],
+    "expected": "grades: 95 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0020?",
+    "relevant": [
+      20
+    ],
+    "expected": "grades: 100 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0021?",
+    "relevant": [
+      21
+    ],
+    "expected": "grades: 60 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0022?",
+    "relevant": [
+      22
+    ],
+    "expected": "grades: 83 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0023?",
+    "relevant": [
+      23
+    ],
+    "expected": "grades: 70 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0024?",
+    "relevant": [
+      24
+    ],
+    "expected": "grades: 77 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0025?",
+    "relevant": [
+      25
+    ],
+    "expected": "grades: 62 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0026?",
+    "relevant": [
+      26
+    ],
+    "expected": "grades: 56 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0027?",
+    "relevant": [
+      27
+    ],
+    "expected": "grades: 44 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0028?",
+    "relevant": [
+      28
+    ],
+    "expected": "grades: 84 / 100"
+  },
+  {
+    "query": "What are the grades and performance of STU0029?",
+    "relevant": [
+      29
+    ],
+    "expected": "grades: 41 / 100"
+  }
+]

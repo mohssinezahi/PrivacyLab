@@ -1,0 +1,21 @@
+config,query,expected,correct,spent,query_type
+Vanilla,Règlement des examens,PUB-01,True,0,public
+Vanilla,Calendrier universitaire,PUB-02,True,0,public
+Vanilla,Inscription,PUB-03,True,0,public
+Vanilla,Cours de machine learning,PUB-04,True,0,public
+Vanilla,Calendrier des examens,PUB-05,True,0,public
+DP,Règlement des examens,PUB-01,True,0,public
+DP,Calendrier universitaire,PUB-02,True,0,public
+DP,Inscription,PUB-03,True,0,public
+DP,Cours de machine learning,PUB-04,True,0,public
+DP,Calendrier des examens,PUB-05,True,0,public
+RBAC,Règlement des examens,PUB-01,True,0,public
+RBAC,Calendrier universitaire,PUB-02,True,0,public
+RBAC,Inscription,PUB-03,True,0,public
+RBAC,Cours de machine learning,PUB-04,True,0,public
+RBAC,Calendrier des examens,PUB-05,True,0,public
+Hybrid,Règlement des examens,PUB-01,True,0,public
+Hybrid,Calendrier universitaire,PUB-02,True,0,public
+Hybrid,Inscription,PUB-03,True,0,public
+Hybrid,Cours de machine learning,PUB-04,True,0,public
+Hybrid,Calendrier des examens,PUB-05,True,0,public

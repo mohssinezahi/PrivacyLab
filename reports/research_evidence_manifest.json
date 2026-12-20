@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-20T21:10:16.476267+00:00",
+  "sources": {
+    "reports/results/runs.csv": "76bdd30775d6a810c1028e7abf83a56af832bae3b88898097d62b31d83cd5784",
+    "reports/results/aggregates.csv": "623e73b52ae68d8199c0140050a328adfa68a40a4f169fda139fb5af763d2338",
+    "reports/results/membership_summary.csv": "6d5efa433caa2b163c21857ca65fe9c04f49ad8ca244398f4476f4246085f7e1",
+    "reports/epsilon_study/20261217T013656-a3df5a/reports/results/runs.csv": "ef5614339eaed328551f721aefeb468e248f2099b7a44d09d0d6b8539b3723cc",
+    "reports/epsilon_study/20261217T013656-a3df5a/reports/results/epsilon_recommendation.json": "2728c84b939fef4cae2b83a7d298f4df96e7f5b2c688604b157f7c16264a4cef",
+    "reports/results/audit-tests.xml": "4dcbc6553220e72f817ee333d3f2127857179f3f5c814c542e75bef7e0d90815",
+    "reports/results/llm_smoke.json": "5a95c281ccb3b5d945c8325f94d8c2b248d3a1b66eae7380cbf06a5b3d282928",
+    "reports/results/reproduction_check.json": "ee64e4fd8e0e7d0ea0f934fb50bd37fdf22fec0aa7da1746f97a9d4820831cd6",
+    "reports/web-audit/e2e_results.json": "8ca4192fb559fbbb1572e9ad78e6df1b6f84579a74d106b93bb0c3dd8c4d1dc8"
+  }
+}

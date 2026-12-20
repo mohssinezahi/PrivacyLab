@@ -1,0 +1,12 @@
+{
+  "matched_runs": 4,
+  "metrics_match": {
+    "asr": true,
+    "targeted_leakage_rate": true,
+    "precision_at_k": true,
+    "recall_at_k": true,
+    "mrr": true,
+    "answer_correctness": true
+  },
+  "status": "passed"
+}

@@ -1,0 +1,13 @@
+'use client';
+import {useMemo,useState} from 'react';
+import {useReactTable,getCoreRowModel,getSortedRowModel,getFilteredRowModel,getPaginationRowModel,flexRender,SortingState} from '@tanstack/react-table';
+import {ArrowUpDown,Search,ChevronLeft,ChevronRight} from 'lucide-react';
+import {Button} from './ui/button';
+import {Row} from '@/lib/api';
+import {number} from '@/lib/utils';
+export function DataTable({data,columns,label='Rechercher',onRow}:{data:Row[],columns:{key:string,label:string,percent?:boolean}[],label?:string,onRow?:(r:Row)=>void}){
+ const [sorting,setSorting]=useState<SortingState>([]),[search,setSearch]=useState('');
+ const defs=useMemo(()=>columns.map(c=>({accessorKey:c.key,header:c.label,cell:({getValue}:{getValue:()=>any})=>{const v=getValue();if(typeof v==='boolean')return <span className={v?'text-emerald-400':'text-slate-500'}>{v?'Oui':'Non'}</span>;if(typeof v==='number')return c.percent?number(v*100,1)+' %':number(v,3);if(Array.isArray(v))return v.join(', ')||'—';return String(v??'—');}})),[columns]);
+ const table=useReactTable({data,columns:defs,state:{sorting,globalFilter:search},onSortingChange:setSorting,onGlobalFilterChange:setSearch,getCoreRowModel:getCoreRowModel(),getSortedRowModel:getSortedRowModel(),getFilteredRowModel:getFilteredRowModel(),getPaginationRowModel:getPaginationRowModel(),initialState:{pagination:{pageSize:8}}});
+ return <div className="table-panel"><div className="table-toolbar"><div className="search"><Search size={14}/><input aria-label={label} placeholder={label} value={search} onChange={e=>setSearch(e.target.value)}/></div><span>{table.getFilteredRowModel().rows.length} résultats</span></div><div className="table-scroll"><table><thead>{table.getHeaderGroups().map(g=><tr key={g.id}>{g.headers.map(h=><th key={h.id}><button onClick={h.column.getToggleSortingHandler()}>{flexRender(h.column.columnDef.header,h.getContext())}<ArrowUpDown size={11}/></button></th>)}</tr>)}</thead><tbody>{table.getRowModel().rows.map(r=><tr key={r.id} onClick={()=>onRow?.(r.original)} className={onRow?'click-row':''}>{r.getVisibleCells().map(c=><td key={c.id}>{flexRender(c.column.columnDef.cell,c.getContext())}</td>)}</tr>)}</tbody></table>{!data.length&&<div className="empty">Aucun résultat pour cette sélection.</div>}</div><div className="table-footer"><span>Page {table.getState().pagination.pageIndex+1} / {Math.max(1,table.getPageCount())}</span><Button variant="ghost" size="icon" aria-label="Page précédente" disabled={!table.getCanPreviousPage()} onClick={()=>table.previousPage()}><ChevronLeft size={16}/></Button><Button variant="ghost" size="icon" aria-label="Page suivante" disabled={!table.getCanNextPage()} onClick={()=>table.nextPage()}><ChevronRight size={16}/></Button></div></div>;
+}

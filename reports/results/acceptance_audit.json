@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "tests": {
+    "tests": 105,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 105
+  },
+  "experiment_runs": 62,
+  "dp_seeds": 10,
+  "records": 300,
+  "attack_templates": 22,
+  "required_figures": 9,
+  "report_pages": 8,
+  "dashboard_pages": 9,
+  "membership_trials": 1240,
+  "aggregate_trials": 186,
+  "executed_notebook_cells": 5,
+  "restricted_output_checks": 1320,
+  "limitations": [
+    "Raw RAG answers are not end-to-end DP",
+    "Synthetic templated workload",
+    "Finite-precision seeded DP simulation",
+    "Demo authentication and in-memory accounting",
+    "Exact-match leakage and source-based answer metrics"
+  ]
+}

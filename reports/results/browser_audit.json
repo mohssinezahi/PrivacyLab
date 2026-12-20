@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "pages": [
+    {
+      "page": "02 \u00b7 RAG interactif",
+      "exceptions": 0
+    },
+    {
+      "page": "03 \u00b7 Attack Lab",
+      "exceptions": 0
+    },
+    {
+      "page": "04 \u00b7 Differential Privacy",
+      "exceptions": 0
+    },
+    {
+      "page": "05 \u00b7 Contr\u00f4le d\u2019acc\u00e8s",
+      "exceptions": 0
+    },
+    {
+      "page": "06 \u00b7 Comparaison",
+      "exceptions": 0
+    },
+    {
+      "page": "07 \u00b7 R\u00e9sultats",
+      "exceptions": 0
+    },
+    {
+      "page": "08 \u00b7 M\u00e9thodologie",
+      "exceptions": 0
+    },
+    {
+      "page": "09 \u00b7 Pr\u00e9sentation",
+      "exceptions": 0
+    }
+  ]
+}
